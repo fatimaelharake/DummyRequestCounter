@@ -1,3 +1,14 @@
 Flask==3.0.3
 redis==5.0.7
 
+# Testing
+pytest
+pytest-cov
+
+# Linting & formatting
+flake8
+black
+
+# Security scanning
+bandit
+pip-audit
